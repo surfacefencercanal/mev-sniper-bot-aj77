@@ -1,4 +1,4 @@
-# 
+# MEV-optimized MEV sniper bot | flash-loan-arbitrage + pump-detection offers the most advanced MEV sniper bot, with flash-loan-arbitrage and pump-detection. Ideal for professional
 
 
 
